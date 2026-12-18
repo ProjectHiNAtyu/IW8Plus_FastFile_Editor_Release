@@ -3,6 +3,15 @@ Please wait a little longer until it is released.<br>
 
 -----
 
+[![Release](https://img.shields.io/github/v/release/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release?logo=github)](https://github.com/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release/releases/latest)
+![Release date](https://img.shields.io/github/release-date/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release)
+[![Downloads](https://img.shields.io/github/downloads/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release/total?logo=github&label=downloads)](https://github.com/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release/releases)
+[![Issues](https://img.shields.io/github/issues/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release?logo=github)](https://github.com/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release/issues)
+![Last commit](https://img.shields.io/github/last-commit/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release)
+[![Stars](https://img.shields.io/github/stars/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release?style=flat&logo=github)](https://github.com/ProjectHiNAtyu/IW8Plus_FastFile_Editor_Release/stargazers)
+
+-----
+
 # This repository was created for academic research and educational purposes.
 # I do not distribute any software such as Injector that can be used directly in the game.
 # If you wish to use these works, you must create your own software and use it at your own risk.
