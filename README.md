@@ -18,15 +18,6 @@ Please wait a little longer until it is released.<br>
 
 -----
 
-[ Contact ]
- 
-- HiNAtyu
-- YouTube : https://www.youtube.com/@HiNAtyuRoom
-- Twitter : @hinatyu ( https://x.com/hinatyu )
-- Discord : hinatapoko ( https://discordapp.com/users/239453096026046464 )
-
------
-
 # IW8Plus_FastFile_Editor_Release
 Offline viewer, editor and map converter for Call of Duty PC fastfiles.<br>
 It opens a retail or custom `.ff` (with its `.fp` / `.fd` patch),<br>
@@ -97,3 +88,65 @@ the full list is in Help > Credit.<br>
 This is a fan-made project for research.<br>
 It is not affiliated with or endorsed by Activision or its studios;<br>
 all game content belongs to its owners.<br>
+
+-----
+
+## Roadmap
+
+Planned work, in order of priority. The items at the top come first.
+
+### Main roadmap
+
+1. **T10 → SAT**: Improve conversion quality and the logic of Zombies (ZM) maps.
+2. **New source titles**: Conversion support for a new game title. *Stay tuned!*
+3. **New conversion routes**: New routes between the game titles already supported. *Stay tuned!*
+4. **IW3/T4 → IW8**: Fix the remaining issues and improve conversion quality.
+5. **IW3/T4 → IW8 → SAT**: Fix the remaining issues, add features and improve conversion quality.
+6. **T7 → IW8**: Fix the remaining issues, add features and improve conversion quality.
+7. **T7 → IW8 → SAT**: Fix the remaining issues, add features and improve conversion quality.
+
+### Side roadmap
+
+Smaller projects worked on alongside the main roadmap, as time allows.
+
+- **IW8Plus FF Editor GUI**
+  - Updated translations
+  - Faster conversions
+  - Better handling of heavy workloads
+  - A simpler, easier-to-use interface
+- **RTM Tool**
+  - Integration with FF Editor
+  - Integration with the client
+  - Easier to use
+- **Client**
+  - New features for everyday convenience
+
+-----
+
+# [ Self-Introduction & Contact ]
+
+Thank you for watching.<br>
+I would be very happy if you would follow, subscribe to, bookmark, like, and comment on my various social media accounts.<br>
+
+- GitHub : https://github.com/ProjectHiNAtyu
+- YouTube : https://www.youtube.com/@HiNAtyuRoom
+- TikTok : https://www.tiktok.com/@hinatyustudio
+- X (Twitter) : @hinatyu ( https://x.com/hinatyu )
+- Discord : hinatapoko ( https://discordapp.com/users/239453096026046464 )
+
+-----
+
+# 【 Promotion 】
+
+If you like my work, I'd be happy if you could sponsor or donate.<br>
+This will help facilitate the development of new features and fixes.<br>
+
+Please note that this is literally a "donation"; it is not a mandatory payment or a demand for money.<br>
+As it is a donation, I cannot guarantee any specific return or benefit in exchange for the contribution.<br>
+Please understand that this is similar in nature to the "Super Chat" feature often seen on YouTube.<br>
+Development will continue regardless of whether donations are received, so please contribute only if you wish to do so.<br>
+That said, I do want to mention that your kind generosity boosts my motivation and could potentially lead to the development of new features.<br>
+
+- Ko-fi: ttps://ko-fi.com/hinatyustudio
+- BTC : 32J66dfWi9dqqWHS2RYR9rFCUNBL88vgUR
+- ETH: 0xaE5D5b3e8E865B2bA676a24eF41d5f4CBD315978
